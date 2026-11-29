@@ -1,41 +1,21 @@
-name: Build mods
-on:
-  push:
-  workflow_dispatch:
-
+name: build
+on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Descomprimir zips
-        run: |
-          mkdir -p work
-          find . -path ./work -prune -o -name '*.zip' -print | while read z; do
-            unzip -q "$z" -d work
-          done
-          ls work
-
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
-
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.10.2
-
-      - name: Compilar
-        run: |
-          for d in work/*/; do
-            echo "=== Compilando $d ==="
-            gradle -p "$d" build --no-daemon
-          done
-
+      - run: gradle build
       - uses: actions/upload-artifact@v4
         with:
-          name: mods
+          name: dron-mod
           path: |
-            work/*/build/libs/*.jar
-            !work/*/build/libs/*-sources.jar
+            build/libs/*.jar
+            !build/libs/*-sources.jar
