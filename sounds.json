@@ -1,0 +1,38 @@
+{
+  "drone_loop": {
+    "sounds": [
+      {
+        "name": "dronmod:drone_loop",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.dronmod.drone_loop"
+  },
+  "static_loop": {
+    "sounds": [
+      {
+        "name": "dronmod:static_loop",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.dronmod.static_loop"
+  },
+  "drone_charge": {
+    "sounds": [
+      {
+        "name": "dronmod:drone_charge",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.dronmod.drone_charge"
+  },
+  "laser_shot": {
+    "sounds": [
+      {
+        "name": "dronmod:laser_shot",
+        "stream": false
+      }
+    ],
+    "subtitle": "subtitles.dronmod.laser_shot"
+  }
+}

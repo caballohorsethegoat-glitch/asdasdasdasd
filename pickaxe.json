@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dronmod:evil_drone_block",
+    "dronmod:pet_drone_block",
+    "dronmod:caldito_mascota"
+  ]
+}

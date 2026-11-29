@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "dronmod:block/drone_block"
+    },
+    "facing=south": {
+      "model": "dronmod:block/drone_block"
+    },
+    "facing=east": {
+      "model": "dronmod:block/drone_block"
+    },
+    "facing=west": {
+      "model": "dronmod:block/drone_block"
+    }
+  }
+}

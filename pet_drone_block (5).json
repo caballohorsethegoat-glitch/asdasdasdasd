@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SCS",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "dronmod:dron_scrap"
+    },
+    "C": {
+      "item": "dronmod:dron_core"
+    },
+    "B": {
+      "item": "dronmod:dron_brain_hacked"
+    }
+  },
+  "result": {
+    "id": "dronmod:pet_drone_block",
+    "count": 1
+  }
+}

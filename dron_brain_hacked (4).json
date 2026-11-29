@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "dronmod:dron_brain"
+    },
+    {
+      "item": "dronmod:dron_core"
+    },
+    {
+      "item": "dronmod:dron_scrap"
+    },
+    {
+      "item": "dronmod:dron_scrap"
+    },
+    {
+      "item": "minecraft:redstone"
+    }
+  ],
+  "result": {
+    "id": "dronmod:dron_brain_hacked",
+    "count": 1
+  }
+}

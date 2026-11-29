@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.dronmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ItemEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

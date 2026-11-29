@@ -1,0 +1,23 @@
+{
+  "entity.dronmod.dron": "Dron",
+  "entity.dronmod.pet_drone": "Dron compañero",
+  "item.dronmod.dron_spawn_egg": "Huevo generador de Dron",
+  "item.dronmod.dron_core": "Núcleo de dron",
+  "item.dronmod.dron_scrap": "Chatarra de dron",
+  "item.dronmod.dron_brain": "Cerebro de dron",
+  "item.dronmod.dron_brain_hacked": "Cerebro de dron hackeado",
+  "item.dronmod.dron_battery": "Batería de dron",
+  "block.dronmod.evil_drone_block": "Dron maligno",
+  "block.dronmod.pet_drone_block": "Dron hackeado",
+  "effect.dronmod.purple_burn": "Fuego morado",
+  "itemGroup.dronmod": "Dron",
+  "key.dronmod.pets": "Menú de compañeros",
+  "key.categories.dronmod": "Dron y compañeros",
+  "subtitles.dronmod.drone_loop": "Zumbido de aspas",
+  "subtitles.dronmod.static_loop": "Estática",
+  "subtitles.dronmod.drone_charge": "El dron carga su láser",
+  "subtitles.dronmod.laser_shot": "Disparo láser",
+  "block.dronmod.caldito_mascota": "Caldito mascota",
+  "effect.dronmod.fear": "Miedo",
+  "entity.dronmod.pet_caldito": "Caldito"
+}
